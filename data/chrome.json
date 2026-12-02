@@ -21,18 +21,18 @@
         "check_method": "api"
       },
       "ios": {
-        "version": "158.0.8127.86",
+        "version": "159.0.8154.57",
         "check_url": "https://versionhistory.googleapis.com/v1/chrome/platforms/ios/channels/stable/versions",
         "check_method": "api"
       },
       "android": {
-        "version": "159.0.8154.33",
+        "version": "159.0.8154.58",
         "check_url": "https://versionhistory.googleapis.com/v1/chrome/platforms/android/channels/stable/versions",
         "check_method": "api"
       }
     }
   },
   "metadata": {
-    "last_checked": "2026-12-01T14:24:55.996774Z"
+    "last_checked": "2026-12-02T20:12:05.127562Z"
   }
 }
