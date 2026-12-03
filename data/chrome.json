@@ -11,12 +11,12 @@
   "versions": {
     "platforms": {
       "windows": {
-        "version": "159.0.8154.34",
+        "version": "159.0.8154.59",
         "check_url": "https://versionhistory.googleapis.com/v1/chrome/platforms/win/channels/stable/versions",
         "check_method": "api"
       },
       "macos": {
-        "version": "159.0.8154.34",
+        "version": "159.0.8154.59",
         "check_url": "https://versionhistory.googleapis.com/v1/chrome/platforms/mac/channels/stable/versions",
         "check_method": "api"
       },
@@ -33,6 +33,6 @@
     }
   },
   "metadata": {
-    "last_checked": "2026-12-02T20:12:05.127562Z"
+    "last_checked": "2026-12-03T23:52:42.930800Z"
   }
 }

@@ -12,7 +12,7 @@
   "versions": {
     "platforms": {
       "windows": {
-        "version": "158.0.4370.45",
+        "version": "158.0.4370.61",
         "check_url": "https://edgeupdates.microsoft.com/api/products",
         "check_method": "api"
       },
@@ -22,7 +22,7 @@
         "check_method": "api"
       },
       "linux": {
-        "version": "158.0.4370.45",
+        "version": "158.0.4370.61",
         "check_url": "https://edgeupdates.microsoft.com/api/products",
         "check_method": "api"
       },
@@ -39,6 +39,6 @@
     }
   },
   "metadata": {
-    "last_checked": "2026-12-02T20:12:06.403112Z"
+    "last_checked": "2026-12-03T23:52:45.415871Z"
   }
 }
