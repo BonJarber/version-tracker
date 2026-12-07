@@ -27,18 +27,18 @@
         "check_method": "api"
       },
       "ios": {
-        "version": "158.0.4370.45",
+        "version": "158.0.4370.61",
         "check_url": "https://edgeupdates.microsoft.com/api/products",
         "check_method": "api"
       },
       "android": {
-        "version": "158.0.4370.56",
+        "version": "158.0.4370.61",
         "check_url": "https://edgeupdates.microsoft.com/api/products",
         "check_method": "api"
       }
     }
   },
   "metadata": {
-    "last_checked": "2026-12-06T05:55:23.070392Z"
+    "last_checked": "2026-12-07T06:21:55.989584Z"
   }
 }
