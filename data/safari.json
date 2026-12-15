@@ -9,18 +9,18 @@
   "versions": {
     "platforms": {
       "macos": {
-        "version": "27.2",
+        "version": "27.3",
         "check_url": "https://developer.apple.com/tutorials/data/index/safari-release-notes",
         "check_method": "api"
       },
       "ios": {
-        "version": "27.2",
+        "version": "27.3",
         "check_url": "https://developer.apple.com/tutorials/data/index/safari-release-notes",
         "check_method": "api"
       }
     }
   },
   "metadata": {
-    "last_checked": "2026-12-14T12:33:56.985123Z"
+    "last_checked": "2026-12-15T18:26:08.568550Z"
   }
 }
