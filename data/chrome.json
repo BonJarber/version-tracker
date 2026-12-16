@@ -21,7 +21,7 @@
         "check_method": "api"
       },
       "ios": {
-        "version": "159.0.8154.57",
+        "version": "160.0.8195.43",
         "check_url": "https://versionhistory.googleapis.com/v1/chrome/platforms/ios/channels/stable/versions",
         "check_method": "api"
       },
@@ -33,6 +33,6 @@
     }
   },
   "metadata": {
-    "last_checked": "2026-12-15T18:26:08.166680Z"
+    "last_checked": "2026-12-16T11:02:57.306442Z"
   }
 }
